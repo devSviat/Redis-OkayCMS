@@ -39,8 +39,8 @@ jobs:
       fail-fast: false
       matrix:
         # Модулі вимагають PHP 8.5+ — версії, на якій стоять сток 4.5.3 і форк і
-        # на якій модуль перевіряють.
-        php: ['8.5']
+        # на якій модуль перевіряють. 8.6 — щоб нова версія PHP не ламала модуль.
+        php: ['8.5', '8.6']
     steps:
       - uses: actions/checkout@v7
 
@@ -253,7 +253,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: ['8.5']
+        php: ['8.5', '8.6']
     steps:
       - uses: actions/checkout@v7
         with:
